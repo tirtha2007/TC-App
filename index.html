@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Wingo Demo</title>
+</head>
+<body style="text-align:center; font-family:Arial;">
+
+<h1>Wingo App</h1>
+
+<p>Period: <span id="p"></span></p>
+<p>Number: <span id="n"></span></p>
+<p>Size: <span id="s"></span></p>
+<p>Color: <span id="c"></span></p>
+
+<button onclick="run()">Run</button>
+
+<script>
+let p = 1000;
+
+function run() {
+  p++;
+
+  let n = Math.floor(Math.random()*10);
+  let s = n < 5 ? "Small" : "Big";
+  let c = n%2==0 ? "Red" : "Green";
+
+  document.getElementById("p").innerText = p;
+  document.getElementById("n").innerText = n;
+  document.getElementById("s").innerText = s;
+  document.getElementById("c").innerText = c;
+}
+</script>
+
+</body>
+</html>
